@@ -5,21 +5,36 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 
 
+
 function App() {
   return (
     <div style={{
-      textAlign: "center",
-      padding: "80px 20px",
-      fontFamily: "Arial"
+      minHeight: '100vh',
+      display: 'flex',
+      flexDirection: 'column',
+      justifyContent: 'center',
+      alignItems: 'center',
+      fontFamily: 'Arial, sans-serif',
+      background: '#f4f7fb',
+      color: '#222',
+      textAlign: 'center',
+      padding: '20px'
     }}>
       <h1>Welcome to Yash-B React App</h1>
-      <h2>React Deployment Testing</h2>
-      <p>GitHub to MilesWeb Deployment Successful!</p>
+
+      <h2>Deployment Testing Successful!</h2>
+
+      <p>React application is running successfully.</p>
+
       <p>Project: yash-b</p>
-      <p>Domain: react.medisystdata.com</p>
+
+      <p>Hosting: MilesWeb</p>
+
+      <p>Deployment: GitHub Actions</p>
+
+      <p>Website: react.medisystdata.com</p>
     </div>
-  );
+  )
 }
 
-export default App;
-
+export default App
